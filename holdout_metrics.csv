@@ -1,0 +1,2 @@
+model,variant,accuracy,balanced_accuracy,malignant_recall,malignant_precision,specificity,malignant_f1,roc_auc,tn,fp,fn,tp
+Logistic regression,All features,0.964912,0.957341,0.928571,0.975000,0.986111,0.951220,0.996032,71,1,3,39

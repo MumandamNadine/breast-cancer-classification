@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.rmhdf5table
+*.h5
+*.pkl
+*.joblib
